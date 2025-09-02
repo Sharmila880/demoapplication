@@ -1,0 +1,52 @@
+.homepage-container {
+  margin: 60px auto;
+  width: 80%;
+  padding: 30px;
+  text-align: center;
+  background: linear-gradient(135deg, #fdfbfb, #ebedee);
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.homepage-container h1 {
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  font-size: 18px;
+  color: #666;
+  margin-bottom: 25px;
+}
+
+.homepage-buttons button {
+  margin: 10px;
+  padding: 12px 18px;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+  color: #fff;
+}
+
+.homepage-buttons button:nth-child(1) {
+  background: #0077ff;
+}
+.homepage-buttons button:nth-child(1):hover {
+  background: #005fcc;
+}
+
+.homepage-buttons button:nth-child(2) {
+  background: #28a745;
+}
+.homepage-buttons button:nth-child(2):hover {
+  background: #1e7e34;
+}
+
+.homepage-buttons button:nth-child(3) {
+  background: #ff9800;
+}
+.homepage-buttons button:nth-child(3):hover {
+  background: #e68900;
+}
